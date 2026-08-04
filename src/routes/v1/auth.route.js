@@ -52,10 +52,14 @@ module.exports = router;
  *                 format: password
  *                 minLength: 8
  *                 description: At least one number and one letter
+ *               jobTitle:
+ *                 type: string
+ *                 maxLength: 30
  *             example:
  *               name: fake name
  *               email: fake@example.com
  *               password: password1
+ *               jobTitle: Software Engineer
  *     responses:
  *       "201":
  *         description: Created

@@ -40,6 +40,11 @@ const userSchema = mongoose.Schema(
       enum: roles,
       default: 'user',
     },
+    jobTitle: {
+      type: String,
+      trim: true,
+      maxlength: 30,
+    },
     isEmailVerified: {
       type: Boolean,
       default: false,

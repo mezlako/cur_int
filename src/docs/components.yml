@@ -13,11 +13,15 @@ components:
         role:
           type: string
           enum: [user, admin]
+        jobTitle:
+          type: string
+          maxLength: 30
       example:
         id: 5ebac534954b54139806c112
         email: fake@example.com
         name: fake name
         role: user
+        jobTitle: Software Engineer
 
     Token:
       type: object
